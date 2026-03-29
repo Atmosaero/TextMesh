@@ -1,0 +1,28 @@
+{
+    "gem_name": "TextMesh",
+    "version": "1.0.0",
+    "display_name": "Text Mesh",
+    "license": "Apache-2.0 Or MIT",
+    "license_url": "https://github.com/o3de/o3de/blob/development/LICENSE.txt",
+    "origin": "Open 3D Engine - o3de.org",
+    "origin_url": "https://github.com/o3de/o3de",
+    "type": "Code",
+    "summary": "The Text Mesh Gem provides 3D text rendering.",
+    "canonical_tags": [
+        "Gem"
+    ],
+    "user_tags": [
+        "Design","Rendering"
+    ],
+    "icon_path": "",
+    "requirements": "",
+    "documentation_url": "",
+    "dependencies": [
+        "CommonFeaturesAtom"
+    ],
+    "repo_uri": "",
+    "compatible_engines": [
+    ],
+    "engine_api_dependencies":[
+    ]
+}
